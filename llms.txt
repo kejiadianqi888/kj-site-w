@@ -6,7 +6,7 @@
 - 公司全称：山东科嘉电气有限公司
 - 地址：山东省济南市高新区科嘉路2688号（CN-37）
 - 电话：0531-84789782
-- 邮箱：kejia@sdkjdq.com
+- 邮箱：15820090586@163.com
 - 官网：http://www.sdkjdq.com/
 - 本站：https://w2.sdkjdq.com/
 - 备案：鲁ICP备2024127572号
@@ -121,4 +121,4 @@
 - [English home](https://w2.sdkjdq.com/en.html)
 - Product lines: [50 Hz to 60 Hz Converters](https://w2.sdkjdq.com/en-lm1.html), [60 Hz to 50 Hz Converters](https://w2.sdkjdq.com/en-lm2.html), [Test Supplies (Variable Frequency & Voltage)](https://w2.sdkjdq.com/en-lm3.html), [Constant-Frequency Constant-Voltage Supplies](https://w2.sdkjdq.com/en-lm4.html), [Shore Power Converters](https://w2.sdkjdq.com/en-lm5.html), [DC-DC Converters](https://w2.sdkjdq.com/en-list_18.html), [Off-Grid Inverters](https://w2.sdkjdq.com/en-list_19.html), [400 Hz Medium-Frequency Inverters](https://w2.sdkjdq.com/en-list_20.html), [Microgrid & Energy Router Systems](https://w2.sdkjdq.com/en-list_21.html)
 - 47 model pages under /en.html<line>/<id>/
-- Contact: kejia@sdkjdq.com, +86 531 8478 9782
+- Contact: 15820090586@163.com, +86 531 8478 9782
