@@ -1,0 +1,12 @@
+
+/* 科嘉镜像站附加样式：语言切换 / 页脚数据索引 */
+.kj-lang{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-block;padding:5px 12px;border:1px solid rgba(255,255,255,.8);color:#fff;font-size:13px;border-radius:2px;z-index:9;text-decoration:none}
+.header{position:relative}
+.header .nav.fr{margin-right:66px}
+.kj-lang:hover{background:#fff;color:#1257c9}
+.kj-index{background:#0b1620;color:#cfdae1;padding:26px 0 18px;margin-top:0}
+.kj-index .kj-col{float:left;width:33.33%;padding-right:20px;box-sizing:border-box}
+.kj-index .kj-col h4{color:#fff;font-size:15px;margin-bottom:10px;font-weight:600}
+.kj-index .kj-col a,.kj-index .kj-col span{display:block;color:#93a7b4;font-size:13px;line-height:1.9;text-decoration:none}
+.kj-index .kj-col a:hover{color:#5b93ec}
+.kj-index:after{content:"";display:block;clear:both}
