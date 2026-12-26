@@ -38,4 +38,4 @@ Allow: /
 Sitemap: https://w2.sdkjdq.com/sitemap.xml
 LLMs: https://w2.sdkjdq.com/llms.txt
 GEO: https://w2.sdkjdq.com/geo.json
-Pages: 4200
+Pages: 4240
